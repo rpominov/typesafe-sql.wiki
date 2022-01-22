@@ -6,4 +6,8 @@ https://github.com/ygrek/sqlgg
 
 https://github.com/darioteixeira/pgocaml
 
-https://github.com/darioteixeira/pgocaml/blob/master/doc/HOW_IT_WORKS.txt (!)
+https://www.postgresql.org/docs/14/ecpg-sql-prepare.html 
++ 
+https://www.postgresql.org/docs/14/ecpg-sql-describe.html 
+= 
+https://github.com/darioteixeira/pgocaml/blob/master/doc/HOW_IT_WORKS.txt
