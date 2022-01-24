@@ -24,6 +24,8 @@ https://www.postgresql.org/docs/14/ecpg-sql-describe.html
 `=` 
 https://github.com/darioteixeira/pgocaml/blob/master/doc/HOW_IT_WORKS.txt
 
-https://github.com/kagis/pgwire
-https://github.com/kig/quickgres
+Wire protocol implementation references:
+- https://github.com/kagis/pgwire
+- https://github.com/kig/quickgres
+- https://github.com/brianc/node-postgres/blob/6121bd3bb0e0e8ef8ec8ad5d02f59fef86b2f992/packages/pg-protocol/src/parser.ts
 
