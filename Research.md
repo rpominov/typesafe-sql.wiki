@@ -25,4 +25,5 @@ https://www.postgresql.org/docs/14/ecpg-sql-describe.html
 https://github.com/darioteixeira/pgocaml/blob/master/doc/HOW_IT_WORKS.txt
 
 https://github.com/kagis/pgwire
+https://github.com/kig/quickgres
 
