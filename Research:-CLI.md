@@ -4,3 +4,4 @@
 - https://github.com/paulmillr/chokidar
 - https://github.com/yuanchuan/node-watch
 - https://github.com/amasad/sane
+- https://github.com/lukeed/watchlist !
