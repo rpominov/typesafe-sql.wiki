@@ -1,3 +1,4 @@
 - https://github.com/akheron/sqltyper
 - https://github.com/darioteixeira/pgocaml
 - https://github.com/ygrek/sqlgg
+- https://github.com/kyleconroy/sqlc
