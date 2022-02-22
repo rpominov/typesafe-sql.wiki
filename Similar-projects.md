@@ -2,3 +2,5 @@
 - https://github.com/darioteixeira/pgocaml
 - https://github.com/ygrek/sqlgg
 - https://github.com/kyleconroy/sqlc
+- https://github.com/adelsz/pgtyped
+- https://github.com/jawj/zapatos
