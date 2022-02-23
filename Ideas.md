@@ -8,6 +8,10 @@ SELECT * FROM users ORDER BY $raw:orderBy(name|age)
 
 The `orderBy` becomes one of the parameters with a type `[#name | #age]`. Under the hood we send both versions to the DB server, and make sure both versions of the query have the same input/output types.
 
+The predefined options solve two problems: 
+ 1. we get example values that we can use to send a query for the analysis;
+ 2. we don't have to worry about SQL injection as only predefined values can be used.
+
 Issue: what to do with the weird characters in the options, like whitespaces or quotes?
 
 ### Batch insert
