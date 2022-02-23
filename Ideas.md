@@ -8,6 +8,8 @@ SELECT * FROM users ORDER BY $raw:orderBy(name|age)
 
 The `orderBy` becomes one of the parameters with a type `[#name | #age]`. Under the hood we send both versions to the DB server, and make sure both versions of the query have the same input/output types.
 
+Issue: what to do with the weird characters in the options, like whitespaces or quotes?
+
 ### Batch insert
 
 To support the case where user want to have a query that can insert arbitrary number of rows into a table we can add support of the following syntax:
