@@ -1,12 +1,12 @@
 ### Raw
 
-To allow insertions of dynamic raw parts of an SQL query we can add support of a syntax like `$raw:someName(optionA|optionB)`. Example:
+To allow insertion of dynamic raw parts of an SQL query we can add support of the following syntax:
 
 ```sql
 SELECT * FROM users ORDER BY $raw:orderBy(name|age)
 ```
 
-The `orderBy` becomes one of the parameters with a type `[#name | #age]`. Under the hood we send both versions to the DB server, and make sure both versions of the query have the same input/output types.
+The `orderBy` becomes one of the parameters with a type `[#name | #age]`. Under the hood we send both versions of the query to the DB server, and make sure both versions have the same input/output types.
 
 The predefined options solve two problems: 
  1. we get example values that we can use to send a query for the analysis;
