@@ -9,3 +9,7 @@
 ### Arguments parsing
 
 - https://github.com/lukeed/mri
+
+### TTY
+
+- https://github.com/SamVerschueren/listr
