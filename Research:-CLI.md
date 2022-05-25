@@ -13,3 +13,4 @@
 ### TTY
 
 - https://github.com/SamVerschueren/listr
+- https://github.com/chalk/chalk
