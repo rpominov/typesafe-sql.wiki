@@ -4,3 +4,4 @@
 - https://github.com/kyleconroy/sqlc
 - https://github.com/adelsz/pgtyped
 - https://github.com/jawj/zapatos
+- https://safeql.dev/
